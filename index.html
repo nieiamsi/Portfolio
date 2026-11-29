@@ -15,11 +15,12 @@
     <meta name="Author" content="Hermon Ermias" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Hermon Ermias | Portfolio</title>
-    <link rel="icon" type="image/png" href="images/favicon.png" >
-    <link rel="stylesheet" href="css/style.css">
-    <link 
-href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" 
-rel="stylesheet"> 
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header>
@@ -31,20 +32,39 @@ rel="stylesheet">
         width="200"
         height="200"
       />
-      <nav class="tagline">Software Enginnering student and aspiring web developer.</nav>
+      <p class="tagline">
+        Software Engineering student and aspiring web developer.
+      </p>
       <nav>
-        <a href="#about">About</a> | <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> | <a href="#education">Education</a> |
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button type="button" class="btn"
-      onclick="document.getElementById('hireDialog').showModal()">Hire Me</button>
+      <button
+        type="button"
+        class="btn"
+        onclick="document.getElementById('hireDialog').showModal()"
+      >
+        Hire Me
+      </button>
       <dialog id="hireDialog">
         <h2>Available for Internships</h2>
-        <p>I am available for internships and freelance web projects from June 2027.</p>
-        <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf">download my CV</a>.</p>
-        <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-        </dialog>
+        <p>
+          I am available for internships and freelance web projects from June
+          2027.
+        </p>
+        <p>
+          <a href="#contact">Send me a message</a> or
+          <a href="files/cv.pdf">download my CV</a>.
+        </p>
+        <button
+          type="button"
+          onclick="document.getElementById('hireDialog').close()"
+        >
+          Close
+        </button>
       </dialog>
     </header>
 
@@ -58,12 +78,18 @@ rel="stylesheet">
           <mark> become a full-stack web developer</mark>.
         </p>
         <p>
-          Languages I have used: <b>Python</b>, <b>C++</b> and <i>a little</i> JavaScript. I am now learning <abbr title="HyperText Markup Language">HTML</abbr> and <abbr title="Cascading Style Sheets">CSS</abbr>.
+          Languages I have used: <b>Python</b>, <b>C++</b> and <i>a little</i>
+          JavaScript. I am now learning
+          <abbr title="HyperText Markup Language">HTML</abbr> and
+          <abbr title="Cascading Style Sheets">CSS</abbr>.
         </p>
         <p>
           Fun fact: I drink 2 litres of H<sub>2</sub>O while coding every day.
         </p>
-        <p>My favorite tag is &lt;main&gt;, because it tells the browser where the important content is &mp; helps screen readers.</p>
+        <p>
+          My favorite tag is &lt;main&gt;, because it tells the browser where
+          the important content is &amp; helps screen readers.
+        </p>
         <h3>Hear my introduction</h3>
         <audio controls>
           <source src="media/intro1.mp3" type="audio/mpeg" />
@@ -92,7 +118,7 @@ rel="stylesheet">
         <ul>
           <li>
             Programming Languages
-            <ul type="square">
+            <ul>
               <li>Python</li>
               <li>C++</li>
               <li>Java</li>
@@ -100,7 +126,7 @@ rel="stylesheet">
           </li>
           <li>
             Web Development
-            <ul type="circle">
+            <ul>
               <li>HTML</li>
               <li>CSS (learning)</li>
               <li>JavaScript (next)</li>
@@ -125,13 +151,35 @@ rel="stylesheet">
         </p>
         <p>
           <label for="lvl-js">JavaScript</label>
-          <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+          <meter
+            id="lvl-js"
+            value="0.2"
+            min="0"
+            max="1"
+            low="0.3"
+            high="0.7"
+            optimum="1"
+          >
+            20%
+          </meter>
         </p>
         <p>
           <label for="lvl-cpp">C++</label>
-          <meter id="lvl-cpp" value="0.5" min="0" max="1" low="0.3" high="0.7" optimum="1">50%</meter>
+          <meter
+            id="lvl-cpp"
+            value="0.5"
+            min="0"
+            max="1"
+            low="0.3"
+            high="0.7"
+            optimum="1"
+          >
+            50%
+          </meter>
         </p>
-        <canvas id="skillbarchart" width="400" height="200">Bar chart of my skills</canvas>
+        <canvas id="skillbarchart" width="400" height="200"
+          >Bar chart of my skills</canvas
+        >
         <script>
           const skillsCanvas = document.getElementById("skillbarchart");
           const skillsCtx = skillsCanvas.getContext("2d");
@@ -212,14 +260,17 @@ int main() {
       <section id="education">
         <h2>Education</h2>
         <h3>Bachelor of Science in Software Engineering</h3>
-        <p>Addis Ababa Science and Technology University (<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>)</p>,
-          <time datetime="2023-09">September 2023</time> - present
+        <p>
+          Addis Ababa Science and Technology University (<abbr
+            title="Addis Ababa Science and Technology University"
+            >AASTU</abbr
+          >), <time datetime="2023-09">September 2023</time> - present
         </p>
         <p>
           <label for="degree">Degree progress</label>
           <progress id="degree" value="40" max="100">40%</progress>
         </p>
-        <table border="1" cellpadding="8" cellspacing="0">
+        <table>
           <caption>
             Academic Record - BSc in Software Engineering
           </caption>
@@ -287,7 +338,9 @@ int main() {
             >hermon.ermias@aastustudent.edu.et</a
           >
         </p>
-        <p>Phone: <a href="tel:+251911123567">+251&nbsp;911&nbsp;123&nbsp;567</a></p>
+        <p>
+          Phone: <a href="tel:+251911123567">+251&nbsp;911&nbsp;123&nbsp;567</a>
+        </p>
         <p>
           Github: <a href="https://github.com/nieiamsi">github.com/nieiamsi</a>
         </p>
@@ -357,7 +410,7 @@ int main() {
             type="text"
             id="phone"
             name="phone"
-            patterns="0[79][0-9]{8}"
+            pattern="0[79][0-9]{8}"
             title="10 digits starting with 09 or 07"
           />
           <br />
@@ -467,9 +520,7 @@ int main() {
     </main>
     <footer>
       <p>&copy; 2026 Hermon Ermias. All rights reserved.</p>
-      <p>
-        Last updated: <time datetime="2026-11-05">5 November, 2026</time>
-      </p>
+      <p>Last updated: <time datetime="2026-11-05">5 November, 2026</time></p>
     </footer>
     <script>
       const canvas = document.getElementById("logo");
@@ -489,8 +540,8 @@ int main() {
       ctx.fillStyle = "#1f5fa8";
       ctx.font = "bold 36px Arial";
       ctx.textAlign = "center";
-      ctx.textBaseline = "middle"
+      ctx.textBaseline = "middle";
       ctx.fillText("HE", 60, 62);
-      </script>
+    </script>
   </body>
 </html>
