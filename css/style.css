@@ -365,3 +365,31 @@ caption {
 ul ul {
   list-style-type: square;
 }
+
+/* ======================================
+   Chapter 3 part II
+   ======================================*/
+
+/* ------------ Lab 21: float and overflow ----------------*/
+
+.screenshot {
+  float: left;
+  width: 45%;
+  margin: 0 1.5rem 1rem 0;
+}
+
+.card h3,
+.card details {
+  clear: both;
+}
+
+.card {
+  overflow: auto;
+}
+
+pre {
+  background-color: #22313f;
+  color: #e4e9f0;
+  padding: 1rem;
+  overflow: auto;
+}
